@@ -22,7 +22,7 @@
 
 ## 💫 À propos de moi
 
-Élève ingénieure en **1ère année du cycle ingénieur (3IIR) à l'EMSI** et développeuse Full Stack junior chez **Luxtech**, à Casablanca. Je conçois des plateformes SaaS multi-tenant, des systèmes de recommandation IA et des applications temps réel. Curieuse, rigoureuse, et passionnée par les architectures modernes.
+Élève ingénieure en **1ère année du cycle ingénieur (3IIR) à l'EMSI** . Je conçois des plateformes SaaS multi-tenant, des systèmes de recommandation IA et des applications temps réel. Curieuse, rigoureuse, et passionnée par les architectures modernes.
 
 - 🎓 **Formation :** cycle ingénieur à l'EMSI • Diplôme de Technicien Spécialisé en Développement Digital (ISTA NTIC Sidi Maarouf, 2026)
 - 🔭 **En ce moment :** plateforme SaaS multi-tenant de tourisme (Laravel 11 + React)
